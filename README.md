@@ -1,0 +1,1 @@
+# SmintonS_Club-manager
